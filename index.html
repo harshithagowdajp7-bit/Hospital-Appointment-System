@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment Booking</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#">CityCare Hospital</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link active" href="#">Home</a>
+          <a class="nav-link active" href="#doctors">Doctors</a>
+          <a class="nav-link active" href="#services">Services</a>
+          <a class="nav-link active" href="#why-choose">Why Choose Us</a>
+          <a class="nav-link active" href="#contact">Contact</a>
+          <a class="nav-link" href="register.html">Register</a>
+          <a class="nav-link active" href="login.html">Login</a>
+          <a class="nav-link" href="admin-login.html">Admin Login</a>
+        </div>
+      </div>
+    </nav>
+    <div class="bgcontainer mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h1>Welcome to CityCare Hospital</h1>
+
+                <p class="lead">
+                Your Health, Our Priority.
+                We provide quality healthcare with experienced doctors and modern facilities.
+                </p>
+
+                <a href="appointment.html" class="btn btn-primary">
+                  Book Appointment
+
+                </a>
+            </div>
+            <div class="col-md-6 text-center">
+
+            <img src="images/docter with patient.jpg"
+                class="img-fluid"
+                alt="Hospital">
+
+            </div>
+        </div>
+    </div>
+    <section class="why-choose" id="why-choose">
+      <div class="container">
+        <h2 class="text-center">Why Choose Our Hospital?</h2>
+        <p class="text-center">We provide world-class healthcare with experienced doctors and advanced medical facilities.</p>
+        <div class="row mt-5">
+            <div class="col-md-3 mb-4 d-flex">
+              <div class="card choose-card">
+                <div class="card-body text-center">
+                  <i class="bi bi-person-heart icon"></i>
+                  <h4>Experienced Doctors</h4>
+                  <p>Expert doctors with years of experience.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 mb-4 d-flex">
+              <div class="card choose-card">
+                <div class="card-body text-center">
+                  <i class="bi bi-heart-pulse-fill icon"></i>
+                  <h4>Quality Treatment</h4>
+                  <p>Advanced care with personalized treatment.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 mb-4 d-flex">
+              <div class="card choose-card">
+                <div class="card-body text-center">
+                  <i class="bi bi-activity icon"></i>
+                  <h4>24/7 Emergency</h4>
+                  <p>Emergency medical services available anytime.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-3 mb-4 d-flex">
+              <div class="card choose-card">
+                <div class="card-body text-center">
+                  <i class="bi bi-hospital icon"></i>
+                  <h4>Modern Equipment</h4>
+                  <p>Latest technology for better healthcare.</p>
+                </div>
+              </div>
+            </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="medical-services" id="services">
+      <div class="container">
+        <h2 class="text-center">Our Medical Services</h2>
+        <p class="text-center">We provide comprehensive healthcare services with experienced doctors and advanced medical facilities.</p>
+        <div class="row mt-5">
+          <div class="col-md-4">
+            <div class="card service-card">
+              <div class="card-body text-center">
+                <i class="bi bi-heart-pulse-fill service-icon icon-blue"></i>
+                <h4>General Checkup</h4>
+                <p>Regular health checkups for all age groups.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card service-card">
+              <div class="card-body text-center">
+                <i class="bi bi-heart service-icon icon-pink"></i>
+                <h4>Cardiology</h4>
+                <p>Expert heart care and advanced cardiac treatments.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card service-card">
+              <div class="card-body text-center">
+                <i class="bi bi-emoji-smile service-icon icon-green"></i>
+                <h4>Dental Care</h4>
+                <p>Complete dental treatments for a healthy smile.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-5">
+          <div class="col-md-4">
+            <div class="card service-card">
+              <div class="card-body text-center">
+                <i class="bi bi-person-hearts service-icon icon-yellow"></i>
+                <h4>Pediatrics</h4>
+                <p>Specialized healthcare services for children.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card service-card">
+              <div class="card-body text-center">
+                <i class="bi bi-activity service-icon icon-purple"></i>
+                <h4>Neurology</h4>
+                <p>Advanced diagnosis and treatment for brain disorders.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card service-card">
+              <div class="card-body text-center">
+                <i class="bi bi-hospital service-icon icon-red"></i>
+                <h4>Emergency Care</h4>
+                <p>24/7 emergency medical services for critical conditions.</p>
+                <a href="#" class="btn btn-outline-primary btn-sm mt-3">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="doctor-section" id="doctors">
+      <div class="container">
+        <h2 class="doctor-heading">Meet Our Doctors</h2>
+        <p class="text-center">Our experienced specialists are dedicated to providing quality healthcare with compassion and expertise.</p>
+        <div class="row mt-5">
+          <div class="col-md-4">
+            <div class="doctor-card text-center">
+              <img src="images/docter1.jpg" class="doctor-img">
+                <h4>Dr. Rajesh Kumar</h4>
+                <h6>Cardiologist</h6>
+                <p>10+ Years Experience</p>
+                <button class="btn btn-primary">View Profile</button>
+              </div>
+            </div>
+          <div class="col-md-4">
+            <div class="doctor-card text-center">
+              <img src="images/docter2.jpg" class="doctor-img">
+                <h4>Dr. Priya Sharma</h4>
+                <h6>Neurologist</h6>
+                <p>8+ Years Experience</p>
+                <button class="btn btn-primary">View Profile</button>
+              </div>
+            </div>
+          <div class="col-md-4">
+            <div class="doctor-card text-center">
+              <img src="images/docter3.jpg" class="doctor-img">
+                <h4>Dr. Ahmed Khan</h4>
+                <h6>Pediatrician</h6>
+                <p>12+ Years Experience</p>
+                <button class="btn btn-primary">View Profile</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer" id="contact">
+    <div class="container">
+        <div class="row">
+            <!-- Hospital Information -->
+            <div class="col-md-4">
+                <h4>CityCare Hospital</h4>
+                <p>
+                    Providing quality healthcare with experienced doctors
+                    and modern medical facilities.
+                </p>
+            </div>
+            <!-- Quick Links -->
+            <div class="col-md-4">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Why Choose Us</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Contact Information -->
+            <div class="col-md-4 contact-info">
+                <h4>Contact Us</h4>
+                <p>📞+91 9876543210</p>
+                <p>✉ citycare@gmail.com</p>
+                <p>📍Bengaluru, Karnataka</p>
+            </div>
+        </div>
+        <hr>
+        <!-- Social Media -->
+        <div class="social-media">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+        </div>
+        <!-- Copyright -->
+        <div class="copyright">
+            <p>© 2026 CityCare Hospital. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+
+
+    <!-- Bootstrap 5 JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

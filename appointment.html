@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Book Appointment</title>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <a class="navbar-brand" href="#">CityCare Hospital</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+            <a class="nav-link" href="index.html">
+        Home
+    </a>
+
+    <a class="nav-link" href="appointments.html">
+        My Appointments
+    </a>
+
+    <a
+        class="nav-link"
+        href="#"
+        onclick="logout()">
+
+        Logout
+
+    </a>
+          
+          <!-- <a class="nav-link" href="index.html">
+                Home
+            </a>
+
+            <a
+    class="nav-link"
+    href="appointment.html"
+    onclick="localStorage.removeItem('editingAppointmentId')">
+
+    Book Appointment
+
+</a>
+
+            <a class="nav-link" href="login.html">
+                Login
+            </a> -->
+        </div>
+      </div>
+    </nav>
+
+    <section class="appointment-section">
+        <div class="container">
+            <h2 class="text-center">Book an Appointment</h2>
+            <p class="text-center">Schedule an appointment with our experienced doctors</p>
+        </div>
+        <form class="appointment-form" id="appointmentForm">
+            <div class="mb-3">
+                <label class="form-label"> Patient Name</label>
+                <input type="text" class="form-control" id="patientName" placeholder="Enter your name" >
+                <small id="nameError" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Age</label>
+                <input type="number" class="form-control" id="age" placeholder="Enter your age">
+                <small id="ageError" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Gender</label>
+                <select class="form-control" id="gender">
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+                <small id="genderError" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Contact Number</label>
+                <input type="tel" class="form-control" id="phone" placeholder="Enter your contact number">
+                <small id="phoneError" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                <small id="emailError" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+
+    <label class="form-label">
+        Department
+    </label>
+
+    <select
+        class="form-control"
+        id="department">
+
+        <option value="">
+            Select Department
+        </option>
+
+        <option>
+            General Medicine
+        </option>
+
+        <option>
+            Cardiology
+        </option>
+
+        <option>
+            Dental Care
+        </option>
+
+        <option>
+            Pediatrics
+        </option>
+
+        <option>
+            Neurology
+        </option>
+
+        <option>
+            Emergency Care
+        </option>
+
+    </select>
+
+    <small
+        id="departmentError"
+        class="text-danger">
+    </small>
+
+</div>
+
+
+<div class="mb-3">
+
+    <label class="form-label">
+        Doctor
+    </label>
+
+    <select
+        class="form-select"
+        id="doctor">
+
+        <option value="">
+            Select Doctor
+        </option>
+
+    </select>
+
+    <small
+        id="doctorError"
+        class="text-danger">
+    </small>
+
+</div>
+            
+            <div class="mb-3">
+                <label class="form-label">Appointment Date</label>
+                <input type="date" class="form-control" id="appointmentDate">
+                <small id="dateError" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Appointment Time</label>
+                <input type="time" class="form-control" id="appointmentTime">
+                <small id="timeError" class="text-danger"></small>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Symptoms / Message</label>
+                <textarea
+                    class="form-control"
+                    rows="4"
+                    placeholder="Describe your symptoms or message"
+                    id="symptoms">
+                </textarea>
+                <small id="symptomsError" class="text-danger"></small>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary">Book Appointment</button>
+            </div>
+        </form>
+        <div id="appointmentSuccess" class="success-card" style="display:none;">
+
+    <div class="success-icon">
+        ✅
+    </div>
+
+    <h2>Appointment Confirmed</h2>
+
+    <p class="success-text">
+        Thank you for booking your appointment.
+    </p>
+
+    <hr>
+
+    <div class="appointment-details">
+
+        <p><strong>Appointment ID :</strong> <span id="appointmentId"></span></p>
+
+        <p><strong>Patient Name :</strong> <span id="displayName"></span></p>
+
+        <p><strong>Gender :</strong> <span id="displayGender"></span></p>
+
+        <p><strong>Age :</strong> <span id="displayAge"></span></p>
+
+        <p><strong>Phone :</strong> <span id="displayPhone"></span></p>
+
+        <p><strong>Email :</strong> <span id="displayEmail"></span></p>
+
+        <p><strong>Department :</strong> <span id="displayDepartment"></span></p>
+
+        <p><strong>Doctor :</strong> <span id="displayDoctor"></span></p>
+
+        <p><strong>Date :</strong> <span id="displayDate"></span></p>
+
+        <p><strong>Time :</strong> <span id="displayTime"></span></p>
+
+        <p><strong>Symptoms :</strong> <span id="displaySymptoms"></span></p>
+
+    </div>
+
+    <button class="btn btn-success mt-3" onclick="window.print()">
+        Print Appointment
+    </button>
+
+</div>
+    </section>
+
+    <script src="appointment.js"></script>
+</body>
+
+</html>
